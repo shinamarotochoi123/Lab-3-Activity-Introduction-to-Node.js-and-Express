@@ -1,0 +1,12 @@
+const express = required('express');
+const app = express();
+const port = 3000;
+
+app.get('/', (req, res) => {
+    res.send('Hello, World');
+
+});
+
+app.listenport, () => {
+    console.log('Server running at http://localhost:${port}');
+}
